@@ -1,4 +1,4 @@
-Political Paradox and Healthcare Benefits in Ohio
+**Political Paradox and Healthcare Benefits in Ohio**
 
 This is the project where I analyzed presidential election results and state benefits enrollment data to detect unusual results across Ohio counties.
 
